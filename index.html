@@ -1,54 +1,73 @@
 <!DOCTYPE html>
-<html lang="fa">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-    <link rel="stylesheet" href="./app.css" />
-  </head>
-  <body>
-    <header class="header">
-      <div class="header-top">
-        <div class="lang-switch">
-          <button>AR</button>
-          <button>EN</button>
-          <span class="globe-icon">🌍</span>
-        </div>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>هتل عباسی</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
 
-        <div class="social">
-          <a href="#">Facebook</a>
-          <a href="#">Twitter</a>
-          <a href="#">YouTube</a>
-          <a href="#">Snapchat</a>
-        </div>
+<header class="header">
 
-        <div class="contact">
-          <a href="#">MY ALGEDRA</a>
-          <a href="mailto:hello@algedra.ae">hello@algedra.ae</a>
-          <a href="tel:+971528111106">+971 52 811 1106</a>
-        </div>
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container topbar-content">
+
+      <div class="contact-info">
+        <a href="https://goo.gl/maps/LbQVgqkb1VXA9Kkn7">
+          📍 اصفهان، چهارباغ عباسی، خیابان آمادگاه، مهمانسرای عباسی
+        </a>
+        <a href="tel:03132226011">
+          ☎ 031-32226011
+        </a>
       </div>
 
-      <div class="header-main">
-        <div class="logo">
-          <img src="logo.png" alt="Logo" />
-        </div>
-
-        <nav class="nav">
-          <ul class="nav-list">
-            <li><a href="#">Item 1</a></li>
-            <li><a href="#">Item 2</a></li>
-            <li><a href="#">Item 3</a></li>
-          </ul>
-        </nav>
-
-        <button class="menu-toggle">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
+      <div class="logo">
+        <img src="logo.png" alt="لوگو هتل عباسی">
       </div>
-    </header>
-    <script src="./app.js"></script>
-  </body>
+
+      <div class="reservation-buttons">
+        <a href="#" class="btn secondary">رزرو آفلاین</a>
+        <a href="#" class="btn primary">رزرو آنلاین</a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <div class="navbar">
+    <div class="container nav-content">
+
+      <button class="menu-toggle" id="menuToggle">☰</button>
+
+      <nav class="nav" id="navMenu">
+        <ul>
+          <li><a href="#">صفحه نخست</a></li>
+
+          <li class="has-submenu">
+            <a href="#">درباره هتل ▾</a>
+            <ul class="submenu">
+              <li><a href="#">درباره هتل عباسی</a></li>
+              <li><a href="#">دست نوشته مهمانان</a></li>
+            </ul>
+          </li>
+
+          <li><a href="#">اتاق و سوئیت</a></li>
+          <li><a href="#">رستوران های هتل</a></li>
+          <li><a href="#">تالارها و سالن ها</a></li>
+          <li><a href="#">رویدادهای هتل</a></li>
+          <li><a href="#">راه های ارتباطی</a></li>
+          <li><a href="#">رزرو نوروز 1405</a></li>
+          <li><a href="#">English</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </div>
+
+</header>
+
+<script src="script.js"></script>
+</body>
 </html>
