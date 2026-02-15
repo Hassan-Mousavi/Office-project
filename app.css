@@ -1,0 +1,175 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  direction: rtl;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Topbar */
+.topbar {
+  background: #111;
+  color: #fff;
+  padding: 10px 0;
+}
+
+.topbar-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.contact-info {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+}
+
+.contact-info a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.logo img {
+  height: 60px;
+}
+
+.reservation-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  padding: 8px 14px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.btn.primary {
+  background: #c8a45a;
+  color: #fff;
+}
+
+.btn.secondary {
+  border: 1px solid #c8a45a;
+  color: #c8a45a;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+/* Navbar */
+.navbar {
+  background: #fff;
+  border-top: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+}
+
+.nav-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #333;
+  padding: 15px 0;
+  display: block;
+}
+
+.nav li {
+  position: relative;
+}
+
+.submenu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: #fff;
+  list-style: none;
+  min-width: 180px;
+  border: 1px solid #eee;
+  display: none;
+}
+
+.submenu li a {
+  padding: 10px;
+}
+
+.has-submenu:hover .submenu {
+  display: block;
+}
+
+/* Mobile */
+.menu-toggle {
+  display: none;
+  font-size: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+@media (max-width: 992px) {
+
+  .topbar-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .contact-info {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .nav ul {
+    flex-direction: column;
+    background: #fff;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 100%;
+    display: none;
+    padding: 20px;
+  }
+
+  .nav.active ul {
+    display: flex;
+  }
+
+  .submenu {
+    position: static;
+    border: none;
+  }
+
+  .has-submenu:hover .submenu {
+    display: none;
+  }
+
+  .has-submenu.active .submenu {
+    display: block;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}

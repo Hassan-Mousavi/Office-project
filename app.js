@@ -1,18 +1,14 @@
-const header = document.querySelector(".header");
-const toggle = document.querySelector(".menu-toggle");
-const nav = document.querySelector(".nav");
+const menuToggle = document.getElementById("menuToggle");
+const navMenu = document.getElementById("navMenu");
+const submenuParent = document.querySelector(".has-submenu");
 
-// Sticky effect
-window.addEventListener("scroll", () => {
-  if (window.scrollY > 50) {
-    header.classList.add("scrolled");
-  } else {
-    header.classList.remove("scrolled");
-  }
+menuToggle.addEventListener("click", () => {
+  navMenu.classList.toggle("active");
 });
 
-// Mobile menu
-toggle.addEventListener("click", () => {
-  nav.classList.toggle("active");
-  toggle.classList.toggle("open");
+submenuParent.addEventListener("click", (e) => {
+  if (window.innerWidth <= 992) {
+    e.preventDefault();
+    submenuParent.classList.toggle("active");
+  }
 });
